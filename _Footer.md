@@ -7,7 +7,7 @@
 * Тестирование приложения на различных версиях операционной системы Windows и на разных конфигурациях оборудования;
 * Выявление, анализ и устранение ошибок, сбоев и некорректной работы приложения в процессе отладки.
 # 
-[Техническое задание.docx](https://github.com/user-attachments/files/25128652/default.docx)
+## [Техническое задание.docx](https://github.com/user-attachments/files/25128652/default.docx)
 # 
 #  Требования
 ##  Функциональные требования
@@ -32,7 +32,7 @@
 * логичная организация элементов управления, понятная навигация и минимальная потребность в обучении для работы с системой;
 * оперативное получение и отображение необходимой информации без длительного ожидания загрузки.
 # 
-[Описание прецендентов.docx](https://github.com/user-attachments/files/25129056/default.docx)
+## [Описание прецендентов.docx](https://github.com/user-attachments/files/25129056/default.docx)
 # 
 # Средства разработки
 # Visual Studio
@@ -71,6 +71,22 @@
 
 ## Окно отчёта финансов
 <img width="700" height="550" alt="финансовый отчет" src="https://github.com/user-attachments/assets/7b1540bb-098e-4678-83f8-1e1831495783" />
+
+# Модульное тестирование
+
+## Модульное тестирование проводилось с помощью тест-кейсов.
+
+## 1.Модуль: RoomsForm (Кабинеты и помещения)
+<img width="644" height="655" alt="таблрасписание" src="https://github.com/user-attachments/assets/26bb04c1-59a7-4388-8f1e-190ef908c1f4" />
+
+## 2.Модуль: ScheduleForm (Расписание занятий)
+<img width="636" height="571" alt="занятия табл" src="https://github.com/user-attachments/assets/cea03196-1d23-4868-9022-45ebdb90c313" />
+
+## 3.Модуль: MastersForm (Наши мастера) 
+<img width="634" height="736" alt="мастератабл" src="https://github.com/user-attachments/assets/60b47faa-8e0b-493b-9282-463e35978ed6" />
+
+## [Модульное тестирование.docx](https://github.com/user-attachments/files/25135640/default.docx)
+
 
 # Интеграционное тестирование
 <img width="650" height="410" alt="интеграционное тестирование" src="https://github.com/user-attachments/assets/500b31e2-592f-4e64-b481-f7142510a947" />
