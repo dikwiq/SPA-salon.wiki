@@ -48,7 +48,40 @@
 <img width="440" height="209" alt="drawio_logo_50px" src="https://github.com/user-attachments/assets/a135049e-2096-4a39-bea6-51a05b18dfdd" />
 
 # Окна
-## Окно входа
+## Окно авторизации
+<img width="700" height="550" alt="авторизация" src="https://github.com/user-attachments/assets/6a1b1860-efef-4dc4-bbfe-dbbe07234795" />
+
+## Главное окно
+<img width="700" height="550" alt="главное окно" src="https://github.com/user-attachments/assets/8738ec92-2f52-4d7a-b4f5-4eedfb511551" />
+
+## Окно управление услугами
+<img width="700" height="550" alt="управление услугами" src="https://github.com/user-attachments/assets/544de492-9a79-4a52-a010-caa7d78e34ae" />
+
+## Окно управление клиентами
+<img width="700" height="550" alt="клиенты" src="https://github.com/user-attachments/assets/2d43df75-c259-4569-92fc-ddb4fe243976" />
+
+## Окно расписание занятий 
+<img width="700" height="550" alt="расписание" src="https://github.com/user-attachments/assets/0b502bf0-91c5-404a-afc9-380680381bd4" />
+
+## Окно мастеров
+<img width="700" height="550" alt="мастера" src="https://github.com/user-attachments/assets/8324b0b2-e0d6-48ff-9814-c23fb312d37b" />
+
+## Окно кабинетов
+<img width="700" height="550" alt="кабинеты" src="https://github.com/user-attachments/assets/ded98b4c-5911-4ee4-9d2d-55d4c45b23ab" /> 
+
+## Окно отчёта финансов
+<img width="700" height="550" alt="финансовый отчет" src="https://github.com/user-attachments/assets/7b1540bb-098e-4678-83f8-1e1831495783" />
+
+
+
+
+
+
+
+
+
+
+
 
 
 
