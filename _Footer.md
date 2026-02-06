@@ -38,6 +38,9 @@
 
 [Спецификация.docx](https://github.com/user-attachments/files/25138385/default.docx)
 
+[Обоснование выбора стека технологий.docx](https://github.com/user-attachments/files/25138594/default.docx)
+
+
 # Средства разработки
 # Visual Studio
 <img width="350" height="300" alt="Visual_Studio_Icon_2019 svg (1)" src="https://github.com/user-attachments/assets/7c776923-3c3a-42a9-9ae7-6cf9998be19e" />
