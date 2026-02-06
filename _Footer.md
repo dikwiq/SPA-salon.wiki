@@ -36,16 +36,16 @@
 # 
 # Средства разработки
 # Visual Studio
-<img width="450" height="400" alt="Visual_Studio_Icon_2019 svg (1)" src="https://github.com/user-attachments/assets/7c776923-3c3a-42a9-9ae7-6cf9998be19e" />
+<img width="350" height="300" alt="Visual_Studio_Icon_2019 svg (1)" src="https://github.com/user-attachments/assets/7c776923-3c3a-42a9-9ae7-6cf9998be19e" />
 
 # C#
-<img width="450" height="400" alt="Logo_C_sharp svg" src="https://github.com/user-attachments/assets/83e640a3-e577-4426-b0b2-8e1fa53f7dce" />
+<img width="350" height="300" alt="Logo_C_sharp svg" src="https://github.com/user-attachments/assets/83e640a3-e577-4426-b0b2-8e1fa53f7dce" />
 
 # SQLite
-<img width="440" height="209" alt="SQLite370 svg" src="https://github.com/user-attachments/assets/4987ba75-1ac3-4fff-842e-33e53ad252ae" />
+<img width="340" height="109" alt="SQLite370 svg" src="https://github.com/user-attachments/assets/4987ba75-1ac3-4fff-842e-33e53ad252ae" />
 
 # Draw.io
-<img width="440" height="209" alt="drawio_logo_50px" src="https://github.com/user-attachments/assets/a135049e-2096-4a39-bea6-51a05b18dfdd" />
+<img width="340" height="109" alt="drawio_logo_50px" src="https://github.com/user-attachments/assets/a135049e-2096-4a39-bea6-51a05b18dfdd" />
 
 # Окна
 ## Окно авторизации
@@ -71,6 +71,21 @@
 
 ## Окно отчёта финансов
 <img width="700" height="550" alt="финансовый отчет" src="https://github.com/user-attachments/assets/7b1540bb-098e-4678-83f8-1e1831495783" />
+
+# Интеграционное тестирование
+<img width="650" height="410" alt="интеграционное тестирование" src="https://github.com/user-attachments/assets/500b31e2-592f-4e64-b481-f7142510a947" />
+
+# Тестовые пути 
+* Т1: 1-2-3-2
+* Т2: 1-2-4-2
+* Т3: 1-2-5-2
+* Т4: 1-2-6-2
+* Т5: 1-2-7-2
+* Т6: 1-2-8-2
+<img width="461" height="603" alt="тестовые пути1" src="https://github.com/user-attachments/assets/d561c313-61af-4064-9753-c61d40da406a" />
+
+
+
 
 
 
