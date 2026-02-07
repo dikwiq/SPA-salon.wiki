@@ -37,10 +37,11 @@
 # Диаграмма вариантов использования
 <img width="657" height="644" alt="диаграмма использования" src="https://github.com/user-attachments/assets/a65f9fb1-9836-4c89-971e-79d0ec0e5d5c" />
 
-[Спецификация.docx](https://github.com/user-attachments/files/25138385/default.docx)
+## [Спецификация.docx](https://github.com/user-attachments/files/25138385/default.docx)
 
-[Обоснование выбора стека технологий.docx](https://github.com/user-attachments/files/25138594/default.docx)
+## [Обоснование выбора стека технологий.docx](https://github.com/user-attachments/files/25138594/default.docx)
 
+## 
 
 # Средства разработки
 # Visual Studio
