@@ -41,7 +41,8 @@
 
 ## [Обоснование выбора стека технологий.docx](https://github.com/user-attachments/files/25138594/default.docx)
 
-## 
+## [Макетирование.docx](https://github.com/user-attachments/files/25294001/default.docx)
+
 
 # Средства разработки
 # Visual Studio
