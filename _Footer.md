@@ -110,6 +110,10 @@
 * Т6: 1-2-8-2
 <img width="461" height="603" alt="тестовые пути1" src="https://github.com/user-attachments/assets/d561c313-61af-4064-9753-c61d40da406a" />
 
+# Ссылка на скачивание приложения
+## <img width="300" height="300" alt="qr (2)" src="https://github.com/user-attachments/assets/0fe29cd2-3a00-4007-b207-0f61f565f0e2" />
+
+
 
 
 
