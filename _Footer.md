@@ -35,7 +35,7 @@
 ## [Описание прецендентов.docx](https://github.com/user-attachments/files/25129056/default.docx)
 
 # Диаграмма вариантов использования
-<img width="657" height="644" alt="диаграмма использования" src="https://github.com/user-attachments/assets/a65f9fb1-9836-4c89-971e-79d0ec0e5d5c" />
+<img width="600" height="700" alt="image" src="https://github.com/user-attachments/assets/314e637f-d756-40b2-92cb-465474cd9864" />
 
 ## [Спецификация.docx](https://github.com/user-attachments/files/25138385/default.docx)
 
