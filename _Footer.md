@@ -39,55 +39,14 @@
 * Обеспечивать быстрый доступ к информации;
 * Корректно функционировать на операционных системах Windows 10 и выше.
 # 
-# [Описание прецендентов.docx](https://github.com/user-attachments/files/25129056/default.docx)
+### [Описание прецендентов.docx](https://github.com/user-attachments/files/25129056/default.docx)
 
 # Диаграмма вариантов использования
 <img width="793" height="680" alt="диаграмма" src="https://github.com/user-attachments/assets/1fccfea0-87f3-4d8b-81d3-47e68d46d0c4" />
-
-## [Спецификация.docx](https://github.com/user-attachments/files/25138385/default.docx)
-
-## [Обоснование выбора стека технологий.docx](https://github.com/user-attachments/files/25138594/default.docx)
-
-## [Макетирование.docx](https://github.com/user-attachments/files/25294001/default.docx)
-
-
-# Средства разработки
-# Visual Studio
-<img width="350" height="300" alt="Visual_Studio_Icon_2019 svg (1)" src="https://github.com/user-attachments/assets/7c776923-3c3a-42a9-9ae7-6cf9998be19e" />
-
-# C#
-<img width="350" height="300" alt="Logo_C_sharp svg" src="https://github.com/user-attachments/assets/83e640a3-e577-4426-b0b2-8e1fa53f7dce" />
-
-# SQLite
-<img width="340" height="109" alt="SQLite370 svg" src="https://github.com/user-attachments/assets/4987ba75-1ac3-4fff-842e-33e53ad252ae" />
-
-# Draw.io
-<img width="340" height="109" alt="drawio_logo_50px" src="https://github.com/user-attachments/assets/a135049e-2096-4a39-bea6-51a05b18dfdd" />
-
-# Окна
-## Окно авторизации
-<img width="700" height="550" alt="авторизация" src="https://github.com/user-attachments/assets/6a1b1860-efef-4dc4-bbfe-dbbe07234795" />
-
-## Главное окно
-<img width="700" height="550" alt="главное окно" src="https://github.com/user-attachments/assets/8738ec92-2f52-4d7a-b4f5-4eedfb511551" />
-
-## Окно управление услугами
-<img width="700" height="550" alt="управление услугами" src="https://github.com/user-attachments/assets/544de492-9a79-4a52-a010-caa7d78e34ae" />
-
-## Окно управление клиентами
-<img width="700" height="550" alt="клиенты" src="https://github.com/user-attachments/assets/2d43df75-c259-4569-92fc-ddb4fe243976" />
-
-## Окно расписание занятий 
-<img width="700" height="550" alt="расписание" src="https://github.com/user-attachments/assets/0b502bf0-91c5-404a-afc9-380680381bd4" />
-
-## Окно мастеров
-<img width="700" height="550" alt="мастера" src="https://github.com/user-attachments/assets/8324b0b2-e0d6-48ff-9814-c23fb312d37b" />
-
-## Окно кабинетов
-<img width="700" height="550" alt="кабинеты" src="https://github.com/user-attachments/assets/ded98b4c-5911-4ee4-9d2d-55d4c45b23ab" /> 
-
-## Окно отчёта финансов
-<img width="700" height="550" alt="финансовый отчет" src="https://github.com/user-attachments/assets/7b1540bb-098e-4678-83f8-1e1831495783" />
+# Инфологическая модель
+<img width="1025" height="603" alt="инфол" src="https://github.com/user-attachments/assets/6ea150d6-719d-46ff-a0c6-ea071ed0452a" />
+# ER-диаграмма
+<img width="1118" height="589" alt="ер" src="https://github.com/user-attachments/assets/beca1fed-fd27-41ac-a4f2-2fd8d1d61a1e" />
 
 # Модульное тестирование
 
