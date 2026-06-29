@@ -42,15 +42,22 @@
 ### [Описание прецендентов.docx](https://github.com/user-attachments/files/25129056/default.docx)
 
 # Диаграмма вариантов использования
-<img width="793" height="680" alt="диаграмма" src="https://github.com/user-attachments/assets/1fccfea0-87f3-4d8b-81d3-47e68d46d0c4" />
+<img width="750" height="650" alt="диаграмма" src="https://github.com/user-attachments/assets/1fccfea0-87f3-4d8b-81d3-47e68d46d0c4" />
 
 # Инфологическая модель
-<img width="1025" height="603" alt="инфол" src="https://github.com/user-attachments/assets/6ea150d6-719d-46ff-a0c6-ea071ed0452a" />
+<img width="850" height="500" alt="инфол" src="https://github.com/user-attachments/assets/6ea150d6-719d-46ff-a0c6-ea071ed0452a" />
 
 # ER-диаграмма
 <img width="1118" height="589" alt="ер" src="https://github.com/user-attachments/assets/beca1fed-fd27-41ac-a4f2-2fd8d1d61a1e" />
 
 # Диаграмма классов
+<img width="854" height="687" alt="классы" src="https://github.com/user-attachments/assets/59df3af9-5bb3-476e-84bf-89f488ff4add" />
+
+# Диаграмма последовательности действий
+<img width="758" height="652" alt="дей" src="https://github.com/user-attachments/assets/ec22da8a-8f6e-4d0a-b508-914f0c93596a" />
+
+# Диаграмма компонентов
+<img width="873" height="611" alt="комп" src="https://github.com/user-attachments/assets/9760aff1-439d-4ae5-bb81-ca1a3c3871d2" />
 
 
 # Модульное тестирование
