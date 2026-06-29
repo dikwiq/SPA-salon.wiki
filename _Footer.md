@@ -61,22 +61,19 @@
 
 # 
 # Тестирование
-# 
 
 # Модульное тестирование
 
 ## Модульное тестирование проводилось с помощью тест-кейсов.
 
-## 1.Модуль: RoomsForm (Кабинеты и помещения)
-<img width="644" height="655" alt="таблрасписание" src="https://github.com/user-attachments/assets/26bb04c1-59a7-4388-8f1e-190ef908c1f4" />
+## 1.Модуль: RegisterForm (Регистрация)
+<img width="640" height="721" alt="image" src="https://github.com/user-attachments/assets/e8b947a5-edd5-4ba7-acdf-4f0c77cf7eb1" />
 
-## 2.Модуль: ScheduleForm (Расписание занятий)
-<img width="636" height="571" alt="занятия табл" src="https://github.com/user-attachments/assets/cea03196-1d23-4868-9022-45ebdb90c313" />
+## 2.Модуль: AdminPanelForm (Панель администратора)
+<img width="634" height="536" alt="image" src="https://github.com/user-attachments/assets/c3ede19c-9c8a-426b-b0ba-9055df0b3226" />
 
-## 3.Модуль: MastersForm (Наши мастера) 
-<img width="634" height="736" alt="мастератабл" src="https://github.com/user-attachments/assets/60b47faa-8e0b-493b-9282-463e35978ed6" />
+## [Модульное тестирование.docx](https://github.com/user-attachments/files/29480257/default.docx)
 
-## [Модульное тестирование.docx](https://github.com/user-attachments/files/25135640/default.docx)
 
 
 # Интеграционное тестирование
