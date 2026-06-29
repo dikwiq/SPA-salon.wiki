@@ -91,7 +91,9 @@
 * Т9: 1-2-4-8-7-8-4-14
 * Т10: 1-2-4-5-4-14
 * Т11: 1-2-4-9-4-14
-<img width="461" height="603" alt="тестовые пути1" src="https://github.com/user-attachments/assets/d561c313-61af-4064-9753-c61d40da406a" />
+<img width="450" height="550" alt="image" src="https://github.com/user-attachments/assets/a4bfc80d-88c5-484c-bd2e-1c51558cf645" />
+
+<img width="450" height="550" alt="image" src="https://github.com/user-attachments/assets/65cbb37e-d928-42c4-ada4-0898737ab6ed" />
 
 # Руководство пользователя
 
