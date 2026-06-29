@@ -95,6 +95,38 @@
 
 <img width="450" height="550" alt="image" src="https://github.com/user-attachments/assets/65cbb37e-d928-42c4-ada4-0898737ab6ed" />
 
+# Окна
+
+## Окно входа
+
+<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/140aa1ff-edc8-449c-be0a-50ffe48de958" />
+
+## Окно регистрации
+
+<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/baa51274-4841-491a-910c-51679a9743a6" />
+
+## Главное окно
+
+<img width="550" height="300" alt="image" src="https://github.com/user-attachments/assets/7d32da0c-cf84-4c79-8dee-75c96442bea3" />
+
+## Окно управления фильмами
+
+<img width="550" height="286" alt="image" src="https://github.com/user-attachments/assets/64182830-ce85-4ffe-a7ae-de4f559896bc" />
+
+## Окно редактирование и добавление фильмов
+
+<img width="300" height="260" alt="image" src="https://github.com/user-attachments/assets/54ff1885-90bc-4905-9bbd-2323aeab2539" />
+<img width="300" height="260" alt="image" src="https://github.com/user-attachments/assets/0613778e-a8ce-46ae-ba34-bfcef2ef2c88" />
+
+## Окно панели администратора
+
+<img width="550" height="250" alt="image" src="https://github.com/user-attachments/assets/b47498b9-6181-4677-bc13-94d66643db10" />
+
+## Окно управления сеансами
+
+<img width="550" height="250" alt="image" src="https://github.com/user-attachments/assets/70840592-b293-4e76-9599-745502fe6cc5" />
+
+
 # Руководство пользователя
 
 [Руководство пользователя.docx](https://github.com/user-attachments/files/29482996/default.docx)
