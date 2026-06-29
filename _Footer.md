@@ -43,10 +43,15 @@
 
 # Диаграмма вариантов использования
 <img width="793" height="680" alt="диаграмма" src="https://github.com/user-attachments/assets/1fccfea0-87f3-4d8b-81d3-47e68d46d0c4" />
+
 # Инфологическая модель
 <img width="1025" height="603" alt="инфол" src="https://github.com/user-attachments/assets/6ea150d6-719d-46ff-a0c6-ea071ed0452a" />
+
 # ER-диаграмма
 <img width="1118" height="589" alt="ер" src="https://github.com/user-attachments/assets/beca1fed-fd27-41ac-a4f2-2fd8d1d61a1e" />
+
+# Диаграмма классов
+
 
 # Модульное тестирование
 
