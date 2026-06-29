@@ -77,7 +77,8 @@
 
 
 # Интеграционное тестирование
-<img width="650" height="410" alt="интеграционное тестирование" src="https://github.com/user-attachments/assets/500b31e2-592f-4e64-b481-f7142510a947" />
+<img width="600" height="650" alt="тест интер" src="https://github.com/user-attachments/assets/fcc80161-4f05-41b5-92c5-2e53ea697fbf" />
+
 
 # Тестовые пути 
 * Т1: 1-2-3-2
