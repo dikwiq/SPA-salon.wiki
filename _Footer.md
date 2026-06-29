@@ -77,16 +77,21 @@
 
 
 # Интеграционное тестирование
-<img width="600" height="650" alt="тест интер" src="https://github.com/user-attachments/assets/fcc80161-4f05-41b5-92c5-2e53ea697fbf" />
-
+<img width="600" height="650" alt="image" src="https://github.com/user-attachments/assets/3904d0b1-9d95-4a77-9d9f-d411099c9eb4" />
 
 # Тестовые пути 
-* Т1: 1-2-3-2
-* Т2: 1-2-4-2
-* Т3: 1-2-5-2
-* Т4: 1-2-6-2
-* Т5: 1-2-7-2
-* Т6: 1-2-8-2
+* Т1: 1-2-3-14
+* Т2: 1-2-3-2-14
+* Т3: 1-2-3-2-4-5-14
+* Т4: 
+* Т5: 
+* Т6:
+* Т7: 
+* Т8:
+* Т9: 
+* Т10:
+* Т11:
+* Т12: 
 <img width="461" height="603" alt="тестовые пути1" src="https://github.com/user-attachments/assets/d561c313-61af-4064-9753-c61d40da406a" />
 
 # Руководство пользователя
