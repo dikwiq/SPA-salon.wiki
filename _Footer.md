@@ -97,7 +97,8 @@
 
 # Руководство пользователя
 
-[Руководство пользователя.docx](https://github.com/user-attachments/files/25314443/default.docx)
+[Руководство пользователя.docx](https://github.com/user-attachments/files/29482996/default.docx)
+
 
 # Заключение
 
