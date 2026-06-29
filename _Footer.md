@@ -39,7 +39,7 @@
 * Обеспечивать быстрый доступ к информации;
 * Корректно функционировать на операционных системах Windows 10 и выше.
 # 
-## [Описание прецендентов.docx](https://github.com/user-attachments/files/25129056/default.docx)
+# [Описание прецендентов.docx](https://github.com/user-attachments/files/25129056/default.docx)
 
 # Диаграмма вариантов использования
 <img width="793" height="680" alt="диаграмма" src="https://github.com/user-attachments/assets/1fccfea0-87f3-4d8b-81d3-47e68d46d0c4" />
